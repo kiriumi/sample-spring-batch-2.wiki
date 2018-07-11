@@ -4,7 +4,7 @@
 ※Initialize this repository with a READMEの☑を外す<br/>
 　∵READMEの有無で初回コミット時に競合を起こすため
 
-### 2. EclipseにGitリポジトリをフォーク### 
+### 2. EclipseにGitリポジトリをフォーク
 
 ### 3. Eclipseでプロジェクトを新規作成
 ※デフォルト・ロケーションにGitリポジトリのフォーク先を指定
