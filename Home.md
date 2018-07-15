@@ -5,4 +5,4 @@ sample-spring-batch-2 の仕様
 * PostgreSQL
 * Gradle
 * JUnit + DBUnit + Spring JUnit
-* ※Spring DBUnitは未使用
+※Spring DBUnitは未使用
