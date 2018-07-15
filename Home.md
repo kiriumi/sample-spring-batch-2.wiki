@@ -4,5 +4,5 @@ sample-spring-batch-2 の仕様
 * MyBatis
 * PostgreSQL
 * Gradle
-* JUnit + DBUnit + Spring JUnit
+* JUnit + DBUnit + Spring JUnit<br/>
 ※Spring DBUnitは未使用
