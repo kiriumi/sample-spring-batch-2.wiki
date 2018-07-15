@@ -1,1 +1,8 @@
-Welcome to the sample-spring-batch-2 wiki!
+sample-spring-batch-2 の仕様
+
+* Spring Batch
+* MyBatis
+* PostgreSQL
+* Gradle
+* JUnit + DBUnit + Spring JUnit
+* ※Spring DBUnitは未使用
